@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""MooStore: loja de Flatpaks do Flathub com tema de vaca."""
 import json, math, random, re, shlex, shutil, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
